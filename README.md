@@ -253,6 +253,14 @@ parallel = true
 jobs = 4
 ```
 
+### Scaffold-ETH 2
+
+[`skills/scaffold-eth-oksolc`](skills/scaffold-eth-oksolc/SKILL.md) is an agent
+skill that scaffolds a Scaffold-ETH 2 Foundry app and builds it with oksolc,
+using the Solidity target that fits the project's pragmas. Copy its `SKILL.md`
+into your agent's skills folder, for example
+`.agents/skills/scaffold-eth-oksolc/`.
+
 ## Install project libraries
 
 For projects that manage libraries as Git submodules:
